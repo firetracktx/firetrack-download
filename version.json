@@ -1,6 +1,6 @@
 {
-  "latest": 42,
+  "latest": 43,
   "min_required": 0,
-  "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Never throw away offline work; load big jobs past 1,000 rows"
+  "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
+  "notes": "Rename FireTrack to Matchline (logo, screens, reports, trade-neutral wording, Android app ID)"
 }

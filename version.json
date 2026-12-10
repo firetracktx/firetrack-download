@@ -1,6 +1,6 @@
 {
-  "latest": 45,
+  "latest": 46,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Remove the old prototype folder (it held a client job name; it was never part of the app)"
+  "notes": "Ignore local .claude/ worktree folder"
 }

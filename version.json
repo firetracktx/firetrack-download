@@ -1,6 +1,6 @@
 {
-  "latest": 26,
+  "latest": 27,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "FireTrack looks and works like Fieldwire (web + phone app) (#3)"
+  "notes": "Sidebar: keep the selected item readable with any company colors"
 }

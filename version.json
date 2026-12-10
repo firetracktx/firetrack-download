@@ -1,6 +1,6 @@
 {
-  "latest": 40,
+  "latest": 41,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Edit and delete task categories; report layout fixes from the phone test"
+  "notes": "App version page: see which build you have, the newest build, and update"
 }

@@ -1,6 +1,6 @@
 {
-  "latest": 35,
+  "latest": 37,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Fixes from the real-phone test (Fold 7)"
+  "notes": "Sign every phone build with the same test key so updates install"
 }

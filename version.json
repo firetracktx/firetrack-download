@@ -1,6 +1,6 @@
 {
-  "latest": 38,
+  "latest": 39,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Tasks page: header rows stay on one line on phones and short screens"
+  "notes": "Offline on the real phone: trust Android's network status, don't blank pages"
 }

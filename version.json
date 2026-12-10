@@ -1,6 +1,6 @@
 {
-  "latest": 25,
+  "latest": 26,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "FireTrack works like Fieldwire (PR #2)"
+  "notes": "FireTrack looks and works like Fieldwire (web + phone app) (#3)"
 }

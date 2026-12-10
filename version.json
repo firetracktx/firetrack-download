@@ -1,6 +1,6 @@
 {
-  "latest": 44,
+  "latest": 45,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Plan types: add Technology, Security and Fire Alarm for low-voltage crews"
+  "notes": "Remove the old prototype folder (it held a client job name; it was never part of the app)"
 }

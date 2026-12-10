@@ -1,6 +1,6 @@
 {
-  "latest": 37,
+  "latest": 38,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Sign every phone build with the same test key so updates install"
+  "notes": "Tasks page: header rows stay on one line on phones and short screens"
 }

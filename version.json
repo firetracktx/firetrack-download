@@ -1,6 +1,6 @@
 {
-  "latest": 33,
+  "latest": 34,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Pull down to sync; see who else is on a plan"
+  "notes": "Re-sync when the app comes back on screen"
 }

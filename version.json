@@ -1,6 +1,6 @@
 {
-  "latest": 46,
+  "latest": 47,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Ignore local .claude/ worktree folder"
+  "notes": "Merge Stripe online checkout (0020) and branches (0021)"
 }

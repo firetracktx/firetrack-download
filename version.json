@@ -1,6 +1,6 @@
 {
-  "latest": 27,
+  "latest": 28,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Sidebar: keep the selected item readable with any company colors"
+  "notes": "People page replaces Team and branding; take the Fieldwire name out of the app"
 }

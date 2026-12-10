@@ -1,6 +1,6 @@
 {
-  "latest": 36,
+  "latest": 35,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Ignore TypeScript build cache file"
+  "notes": "Fixes from the real-phone test (Fold 7)"
 }

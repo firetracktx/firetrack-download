@@ -1,6 +1,6 @@
 {
-  "latest": 48,
+  "latest": 49,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Operator page: wait for the operator check instead of redirecting on a fresh load"
+  "notes": "Support access switch (0022): customer-controlled, time-limited, logged Matchline support access"
 }

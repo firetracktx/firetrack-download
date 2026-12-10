@@ -1,6 +1,6 @@
 {
-  "latest": 31,
+  "latest": 32,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Offline mode, part 1: work with no signal"
+  "notes": "Markup fixes from field test; email invites (client side)"
 }

@@ -1,6 +1,6 @@
 {
-  "latest": 43,
+  "latest": 44,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Rename FireTrack to Matchline (logo, screens, reports, trade-neutral wording, Android app ID)"
+  "notes": "Plan types: add Technology, Security and Fire Alarm for low-voltage crews"
 }

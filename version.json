@@ -1,6 +1,6 @@
 {
-  "latest": 30,
+  "latest": 31,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Alerts for watched tasks (bell + phone alerts)"
+  "notes": "Offline mode, part 1: work with no signal"
 }

@@ -1,6 +1,6 @@
 {
-  "latest": 28,
+  "latest": 29,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "People page replaces Team and branding; take the Fieldwire name out of the app"
+  "notes": "Remove manpower, cost and tags; easier categories on the phone"
 }

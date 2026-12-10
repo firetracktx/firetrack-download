@@ -1,6 +1,6 @@
 {
-  "latest": 34,
+  "latest": 36,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Re-sync when the app comes back on screen"
+  "notes": "Ignore TypeScript build cache file"
 }

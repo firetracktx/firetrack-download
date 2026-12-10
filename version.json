@@ -1,6 +1,6 @@
 {
-  "latest": 29,
+  "latest": 30,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/FireTrack.apk",
-  "notes": "Remove manpower, cost and tags; easier categories on the phone"
+  "notes": "Alerts for watched tasks (bell + phone alerts)"
 }

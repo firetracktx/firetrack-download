@@ -1,6 +1,6 @@
 {
-  "latest": 47,
+  "latest": 48,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Merge Stripe online checkout (0020) and branches (0021)"
+  "notes": "Operator page: wait for the operator check instead of redirecting on a fresh load"
 }

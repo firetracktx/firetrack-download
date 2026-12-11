@@ -1,6 +1,6 @@
 {
-  "latest": 70,
+  "latest": 71,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "QA fixes: smoother zoom with many pins, contact form never sticks on Sending, no double tasks or double report submits, one tab sends the offline queue"
+  "notes": "Merge field/phone usability fixes"
 }

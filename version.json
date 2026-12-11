@@ -1,6 +1,6 @@
 {
-  "latest": 64,
+  "latest": 65,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Visitor counts on the public website pages (Vercel Web Analytics, no cookies)"
+  "notes": "vercel.json: app routes rewrite to /app (cleanUrls), incl. bare /signin"
 }

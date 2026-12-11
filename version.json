@@ -1,6 +1,6 @@
 {
-  "latest": 67,
+  "latest": 68,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Reports: long task titles wrap beside category/plan text; category totals move off the cover when too tall"
+  "notes": "Billing safety: no double charges, seats added are paid now, no deleting a billed company"
 }

@@ -1,6 +1,6 @@
 {
-  "latest": 58,
+  "latest": 59,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Merge security audit (0025) and owner blog (0026); lock blog functions, CSP for blog images/YouTube"
+  "notes": "Merge branch 'worktree-agent-ac59d76588fe14039'"
 }

@@ -1,6 +1,6 @@
 {
-  "latest": 59,
+  "latest": 60,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Merge branch 'worktree-agent-ac59d76588fe14039'"
+  "notes": "0028: database messages in today's words"
 }

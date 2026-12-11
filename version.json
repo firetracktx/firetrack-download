@@ -1,6 +1,6 @@
 {
-  "latest": 71,
+  "latest": 72,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Merge field/phone usability fixes"
+  "notes": "Merge Admin control room, user tools, free trial, emergency access"
 }

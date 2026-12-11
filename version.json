@@ -1,6 +1,6 @@
 {
-  "latest": 69,
+  "latest": 70,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "0032: Matchline staff aren't held to the 3-companies-per-login limit (test companies)"
+  "notes": "QA fixes: smoother zoom with many pins, contact form never sticks on Sending, no double tasks or double report submits, one tab sends the offline queue"
 }

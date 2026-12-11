@@ -1,6 +1,6 @@
 {
-  "latest": 49,
+  "latest": 50,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Support access switch (0022): customer-controlled, time-limited, logged Matchline support access"
+  "notes": "Support email: support@matchlinehq.com"
 }

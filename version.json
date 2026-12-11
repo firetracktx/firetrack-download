@@ -1,6 +1,6 @@
 {
-  "latest": 60,
+  "latest": 61,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "0028: database messages in today's words"
+  "notes": "Merge report templates; Q/C in template columns"
 }

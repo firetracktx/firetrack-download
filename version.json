@@ -1,6 +1,6 @@
 {
-  "latest": 68,
+  "latest": 69,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Billing safety: no double charges, seats added are paid now, no deleting a billed company"
+  "notes": "0032: Matchline staff aren't held to the 3-companies-per-login limit (test companies)"
 }

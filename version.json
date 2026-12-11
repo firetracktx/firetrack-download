@@ -1,6 +1,6 @@
 {
-  "latest": 57,
+  "latest": 58,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Merge remote-tracking branch 'origin/main'"
+  "notes": "Merge security audit (0025) and owner blog (0026); lock blog functions, CSP for blog images/YouTube"
 }

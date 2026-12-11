@@ -1,6 +1,6 @@
 {
-  "latest": 66,
+  "latest": 67,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Privacy/Terms: sign-in emails are sent through Gmail SMTP (as configured in Supabase)"
+  "notes": "Reports: long task titles wrap beside category/plan text; category totals move off the cover when too tall"
 }

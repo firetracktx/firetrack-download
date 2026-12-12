@@ -1,6 +1,6 @@
 {
-  "latest": 78,
+  "latest": 79,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Website help guides: /help and the punch walk guide"
+  "notes": "Lock the support guard function to triggers only"
 }

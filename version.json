@@ -1,6 +1,6 @@
 {
-  "latest": 72,
+  "latest": 73,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Merge Admin control room, user tools, free trial, emergency access"
+  "notes": "Public ideas board: /ideas page, voting, admin Ideas tab (0048)"
 }

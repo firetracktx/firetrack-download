@@ -1,6 +1,6 @@
 {
-  "latest": 80,
+  "latest": 81,
   "min_required": 0,
   "url": "https://github.com/firetracktx/firetrack-download/releases/latest/download/Matchline.apk",
-  "notes": "Website: Help in the top menu; footer link renamed to Help"
+  "notes": "Trash ends support access: deleting a company turns off its support grant"
 }
